@@ -1,2 +1,3 @@
-# deyagear-site
-deya global website, deyagear.com
+# deyagear.com
+
+Static website for deya. Pages deploys from the main branch.
