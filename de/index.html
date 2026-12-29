@@ -42,6 +42,7 @@ input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #1C6C
 .subbar{position:sticky;bottom:0}
 @media (max-height:799px),(max-width:700px){.subbar{position:relative;bottom:auto}}
 .sub{grid-template-columns:minmax(0,1fr) minmax(0,640px) minmax(0,1fr)}
+.turnbg{background:linear-gradient(to bottom,#0E192B 0%,#131F33 22%,#15253C 55%,#16263D 67%,#2C3A56 89%,#28395A 100%)}.turn{max-width:1920px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.turnpic{position:relative;aspect-ratio:1/1;overflow:hidden}.turntxt{display:flex;flex-direction:column;justify-content:center;gap:24px;padding:48px clamp(20px,4.4vw,64px)}.spb{position:absolute;right:16px;top:16px;width:48px;height:44px;display:flex;align-items:center;justify-content:center;border:0;border-radius:4px;background:rgba(5,5,7,.55);cursor:pointer}
 .ban{position:relative;max-width:1920px;margin:0 auto;aspect-ratio:32/15;min-height:520px;width:100%}.banpic{position:absolute;inset:0}.banpic::after{content:'';position:absolute;inset:0;background:linear-gradient(to left,rgba(5,7,9,.78) 0%,rgba(5,7,9,.6) 36%,rgba(5,7,9,0) 60%)}.bantxt{position:absolute;top:0;bottom:0;right:0;width:46%;box-sizing:border-box;padding:0 clamp(20px,4.4vw,64px) 0 0;display:flex;flex-direction:column;justify-content:center;gap:22px}
 .card{aspect-ratio:3 / 4.4}
 @media (min-width:1000px){.door{grid-template-columns:minmax(0,4fr) minmax(0,9fr)!important}}
@@ -54,6 +55,7 @@ input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #1C6C
 .aw{grid-template-columns:repeat(2,minmax(0,1fr))}.aw.awn{grid-template-columns:repeat(2,minmax(0,1fr))}
 .duo{grid-template-columns:minmax(0,1fr)}
 .air .banpic::after{background:linear-gradient(to top,#0B1218 0%,rgba(11,18,24,0) 24%)}.air .bantxt{position:relative;bottom:auto;width:auto;padding:16px 20px 64px}.airh{position:relative;top:auto;left:auto;text-align:left;padding:8px 20px 0;font-size:40px;color:#FFFFFF}
+.turnbg{background:#28395A}.turn{grid-template-columns:minmax(0,1fr)}.turnpic{order:-1}.turntxt{padding:36px 20px 64px}
 .ban{aspect-ratio:auto;min-height:0}.banpic{position:relative;inset:auto;aspect-ratio:1/1}.banpic::after{background:linear-gradient(to top,#0B0D0F 0%,rgba(11,13,15,0) 26%)}.bantxt{position:relative;width:auto;padding:8px 20px 64px}
 .slide{padding-top:300px}
 .card{aspect-ratio:1 / 1}
@@ -157,6 +159,13 @@ input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #1C6C
 <div class="bantxt"><h2 style="margin: 0; font-size: clamp(38px, 5vw, 76px); line-height: 1.02; letter-spacing: -0.035em; text-wrap: balance">Die Tasche, die Ihre Powerbank braucht.</h2>
 <p style="margin: 0; font-size: 20px; line-height: 1.5; font-weight: 600">Flammhemmendes Futter aus oxidierter Faser, in Taiwan gewebt.</p>
 <div><a href="brand.html#flame-retardant" style="display: inline-flex; align-items: center; align-self: flex-start; min-height: 50px; box-sizing: border-box; padding: 0 26px; background: #FFFFFF; color: #0B0B0D; border-radius: 4px; font-size: 16px; font-weight: 700; text-decoration: none">Zur flammhemmenden Serie</a></div></div>
+</div></section>
+<section id="turn" class="turnbg" style="color: #FFFFFF"><div class="turn">
+<div class="turntxt"><h2 style="margin: 0; font-size: clamp(36px, 4.2vw, 64px); line-height: 1.04; letter-spacing: -0.03em; text-wrap: balance">Hier hat der Akku seinen Platz.</h2>
+<p style="margin: 0; font-size: 20px; line-height: 1.55; max-width: 520px">Das linke Seitenfach ist flammhemmend gefüttert. Der Rest ist ein leichter Rucksack für jeden Tag, fürs Büro oder fürs Gate.</p>
+<dl style="margin: 0; font-size: 17px; line-height: 1.45; max-width: 520px"><div style="display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 12px; border-top: 1px solid #51617F; padding: 12px 0"><dt style="color: #D5D7D9">Gewicht</dt><dd style="margin: 0; font-weight: 600">655 g</dd></div><div style="display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 12px; border-top: 1px solid #51617F; padding: 12px 0"><dt style="color: #D5D7D9">Laptop</dt><dd style="margin: 0; font-weight: 600">Bis 16 Zoll</dd></div><div style="display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 12px; border-top: 1px solid #51617F; padding: 12px 0"><dt style="color: #D5D7D9">Flammtest</dt><dd style="margin: 0; font-weight: 600">Stufe 1, Futtergewebe</dd></div></dl>
+<div><a href="protective-tech.html" style="display: inline-flex; align-items: center; align-self: flex-start; min-height: 50px; box-sizing: border-box; padding: 0 26px; background: #FFFFFF; color: #0B0B0D; border-radius: 4px; font-size: 16px; font-weight: 700; text-decoration: none">Zu den Schutztaschen</a></div></div>
+<div class="turnpic"><video src="../assets/flamespin.mp4?v=2" poster="../assets/flameposter.jpg?v=2" autoplay muted loop playsinline preload="metadata" aria-label="Ein schwarzer flammhemmender deya Rucksack dreht sich langsam. Ohne Ton." style="display: block; width: 100%; height: 100%; object-fit: cover"></video><button type="button" aria-label="Drehenden Rucksack anhalten oder abspielen" data-spin class="spb"><svg aria-hidden="true" width="22" height="16" viewBox="0 0 22 16" fill="#FFFFFF"><path d="M0 1 L9 8 L0 15 Z"></path><path d="M13 1 h3 v14 h-3 Z M19 1 h3 v14 h-3 Z"></path></svg></button></div>
 </div></section>
 
 <section id="doors">
@@ -311,6 +320,6 @@ input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #1C6C
 
 </div>
 
-<script src="../assets/site.js?v=6a84303c" defer></script>
+<script src="../assets/site.js?v=2024625e" defer></script>
 </body>
 </html>
